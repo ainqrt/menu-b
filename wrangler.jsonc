@@ -7,11 +7,11 @@
     {
       "binding": "DB",
       "database_name": "menu",
-      "database_id": ""
+      "database_id": "08a6af3a-2199-4c09-80b6-f30d9785d3db"
     }
   ],
   "vars": {
-    "JWT_SECRET": "",
+    "JWT_SECRET": "08a6af3a-2199-4c09-80b6-f30d9785d3db",
     "APP_ENV": "development"
   }
 }
